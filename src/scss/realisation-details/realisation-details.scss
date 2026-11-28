@@ -170,8 +170,18 @@
                     }
 
                     .image-container {
+                        display: block;
                         width: 100%;
                         height: 500px;
+                        padding: 0;
+                        border: 0;
+                        background: transparent;
+                        cursor: zoom-in;
+
+                        &:focus-visible {
+                            outline: 3px solid $accent-color;
+                            outline-offset: 4px;
+                        }
 
                         @media (max-width: 1000px) {
                             height: 400px;

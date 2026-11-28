@@ -1,14 +1,15 @@
 import { type MouseEvent, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
+import { Link } from "react-router-dom";
 import showcaseStyles from "../../scss/showcase-clients/gnome-et-rhone.scss?inline";
 import menu1 from "../../assets/img/showcase-clients/gnome-et-rhone/menu/menu-1.webp";
 import menu2 from "../../assets/img/showcase-clients/gnome-et-rhone/menu/menu-2.webp";
 import menu3 from "../../assets/img/showcase-clients/gnome-et-rhone/menu/menu-3.webp";
-import heroFrontage from "../../assets/img/showcase-clients/gnome-et-rhone/hero/devanture.jpg";
-import terrace from "../../assets/img/showcase-clients/gnome-et-rhone/exterieur/terrasse.jpg";
-import eveningRoom from "../../assets/img/showcase-clients/gnome-et-rhone/interieur/salle-soiree.jpg";
-import liveMusic from "../../assets/img/showcase-clients/gnome-et-rhone/interieur/soiree-musicale.jpg";
-import foosballRoom from "../../assets/img/showcase-clients/gnome-et-rhone/interieur/salle-babyfoot.jpg";
+import heroFrontage from "../../assets/img/showcase-clients/gnome-et-rhone/hero/devanture.webp";
+import terrace from "../../assets/img/showcase-clients/gnome-et-rhone/exterieur/terrasse.webp";
+import eveningRoom from "../../assets/img/showcase-clients/gnome-et-rhone/interieur/salle-soiree.webp";
+import liveMusic from "../../assets/img/showcase-clients/gnome-et-rhone/interieur/soiree-musicale.webp";
+import foosballRoom from "../../assets/img/showcase-clients/gnome-et-rhone/interieur/salle-babyfoot.webp";
 
 const restaurant = {
   address: "Le Gnome et Rhône, 157 Av. Maréchal de Saxe, 69003 Lyon",
@@ -111,9 +112,9 @@ export default function GnomeEtRhoneShowcase() {
 
   const showcase = (
     <div className="gnome-showcase">
-      <a className="showcase-back" href="/showcase-clients">
+      <Link className="showcase-back" to="/showcase-clients">
         ← Retour
-      </a>
+      </Link>
       <header className="site-header">
         <a
           href="#accueil"

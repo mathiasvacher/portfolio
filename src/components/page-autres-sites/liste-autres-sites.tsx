@@ -10,7 +10,7 @@ const autresSites = [
       "Un outil pour vous aider à choisir quoi manger quand l'inspiration manque (très utile avec votre chéri(e)...).",
     url: "https://www.jesaispas.mathiasvacher.fr/",
     githubUrl: "https://github.com/mathiasvacher/je-sais-pas",
-    illustration: illustrations["../../assets/img/autres-sites/jesaispas.jpg"],
+    illustration: illustrations["../../assets/img/autres-sites/jesaispas.webp"],
     technologies: ["React", "TypeScript", "Vite"],
   },
   {
@@ -19,7 +19,7 @@ const autresSites = [
       "Consultez la météo d'une ville grâce à une API, avec recherche et autocomplétion.",
     url: "https://www.meteo.mathiasvacher.fr/",
     githubUrl: "https://github.com/mathiasvacher/meteo",
-    illustration: illustrations["../../assets/img/autres-sites/meteo.jpg"],
+    illustration: illustrations["../../assets/img/autres-sites/meteo.webp"],
     technologies: ["React", "TypeScript", "API météo"],
   },
 ];
@@ -49,6 +49,8 @@ function ListeAutresSites() {
                     src={site.illustration}
                     alt={`Aperçu du site ${site.titre}`}
                     className="site-illustration"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </a>
               )}

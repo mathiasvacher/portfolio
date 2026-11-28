@@ -1,34 +1,80 @@
-import React from 'react';
+import { useEffect, useRef } from "react";
 
 interface ModalProps {
   isOpen: boolean;
   onClose: () => void;
-  imageUrl: string;
   images: string[];
   currentIndex: number;
   onNavigate: (index: number) => void;
+  altPrefix: string;
 }
 
-const ImageModal: React.FC<ModalProps> = ({
+function ImageModal({
   isOpen,
   onClose,
-  imageUrl,
   images,
   currentIndex,
   onNavigate,
-}) => {
+  altPrefix,
+}: ModalProps) {
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const hasPrevious = currentIndex > 0;
+  const hasNext = currentIndex < images.length - 1;
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const previouslyFocused = document.activeElement as HTMLElement | null;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    closeButtonRef.current?.focus();
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") onClose();
+      if (event.key === "ArrowLeft" && hasPrevious) onNavigate(currentIndex - 1);
+      if (event.key === "ArrowRight" && hasNext) onNavigate(currentIndex + 1);
+    };
+
+    document.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      document.removeEventListener("keydown", handleKeyDown);
+      document.body.style.overflow = previousOverflow;
+      previouslyFocused?.focus();
+    };
+  }, [isOpen, currentIndex, hasPrevious, hasNext, onClose, onNavigate]);
+
   if (!isOpen) return null;
 
+  const imageUrl = images[currentIndex];
+
   return (
-    <div className="image-modal" onClick={onClose}>
+    <div
+      className="image-modal"
+      onClick={onClose}
+      role="dialog"
+      aria-modal="true"
+      aria-label={`${altPrefix} — image ${currentIndex + 1} sur ${images.length}`}
+    >
       <div className="modal-content" onClick={(e) => e.stopPropagation()}>
-        <button className="close-modal bouton" onClick={onClose}>×</button>
-        
+        <button
+          ref={closeButtonRef}
+          className="close-modal bouton"
+          type="button"
+          onClick={onClose}
+          aria-label="Fermer l'image"
+        >
+          ×
+        </button>
+
         <div className="modal-image-container">
-          <img src={imageUrl} alt="Large View" className="modal-image" />
+          <img
+            src={imageUrl}
+            alt={`${altPrefix} — image ${currentIndex + 1}`}
+            className="modal-image"
+          />
         </div>
 
-        {/* Bouton ouvrir dans un nouvel onglet */}
         <div className="open-new-tab-container">
           <a
             href={imageUrl}
@@ -43,15 +89,19 @@ const ImageModal: React.FC<ModalProps> = ({
         <div className="navigation-buttons-modal">
           <button
             className="prev-button-modal bouton"
+            type="button"
             onClick={() => onNavigate(currentIndex - 1)}
-            disabled={currentIndex === 0}
+            disabled={!hasPrevious}
+            aria-label="Image précédente"
           >
             ←
           </button>
           <button
             className="next-button-modal bouton"
+            type="button"
             onClick={() => onNavigate(currentIndex + 1)}
-            disabled={currentIndex === images.length - 1}
+            disabled={!hasNext}
+            aria-label="Image suivante"
           >
             →
           </button>
@@ -59,6 +109,6 @@ const ImageModal: React.FC<ModalProps> = ({
       </div>
     </div>
   );
-};
+}
 
 export default ImageModal;

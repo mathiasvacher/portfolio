@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useId, useState, type MouseEvent } from 'react';
 
 type Formation = {
     nomEcole: string;
@@ -29,18 +29,31 @@ const Timeline = ({ formations }: TimelineProps) => {
 
 const TimelineItem = ({ formation }: { formation: Formation }) => {
   const [isOpen, setIsOpen] = useState(false);
+  const detailsId = useId();
 
   const toggleDetails = () => {
-    setIsOpen(!isOpen);
+    setIsOpen((open) => !open);
   };
+
+  // Les clics sur les boutons et liens internes ne doivent pas replier la carte.
+  const stopPropagation = (event: MouseEvent) => event.stopPropagation();
 
   return (
     <div className="timeline-item" onClick={toggleDetails}>
-      <div className="instruction-container">
-        <span className="instruction-arrow bottom-arrow">↓</span>
-        <p className='instruction'>appuie pour plus d'infos</p>
-        <span className="instruction-arrow bottom-arrow">↓</span>
-      </div>
+      <button
+        type="button"
+        className="instruction-container button-reset"
+        onClick={(event) => {
+          stopPropagation(event);
+          toggleDetails();
+        }}
+        aria-expanded={isOpen}
+        aria-controls={detailsId}
+      >
+        <span className="instruction-arrow bottom-arrow" aria-hidden="true">{isOpen ? "↑" : "↓"}</span>
+        <span className='instruction'>{isOpen ? "Masquer les détails" : "Voir plus de détails"}</span>
+        <span className="instruction-arrow bottom-arrow" aria-hidden="true">{isOpen ? "↑" : "↓"}</span>
+      </button>
 
       <div className="timeline-point"></div>
       <div className="timeline-info"><p>{formation.niveauPostBac}</p></div>
@@ -52,7 +65,12 @@ const TimelineItem = ({ formation }: { formation: Formation }) => {
         </h3>
         <p className='date'>{formation.dates}</p>
 
-        <div className={`timeline-details ${isOpen ? 'open' : ''}`}>
+        <div
+          id={detailsId}
+          className={`timeline-details ${isOpen ? 'open' : ''}`}
+          inert={!isOpen}
+          onClick={stopPropagation}
+        >
           <p>{formation.description}</p>
 
           <p className='titre-liste'>{formation.titreListe}</p>

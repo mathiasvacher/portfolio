@@ -47,7 +47,9 @@ header {
                 
     
             .nom {
-                h1 {
+                .site-name {
+                    display: block;
+                    font-family: $font-clash;
                     color: $white-text;
                     font-size: clamp(1.2rem, calc(1.1rem + 1vw), 1.8rem);
                     font-weight: 500;

@@ -7,7 +7,7 @@ function Hero() {
         <div className="content">
           <p className="job-title">Développeur web freelance</p>
 
-          <h2>Des sites pensés pour vous ressembler — et vous faire avancer.</h2>
+          <h1>Des sites pensés pour vous ressembler — et vous faire avancer.</h1>
 
           <p className="description">
             Moi, c&apos;est Mathias. J&apos;aime transformer une idée, une activité ou une
@@ -20,22 +20,24 @@ function Hero() {
 
           <div className="btn-hero">
             <Link to="/services" className="bouton">
-              Services
+              Découvrir mes services
             </Link>
-            <a href="#realisations" className="bouton">
-              {" "}
+            <a href="#realisations" className="bouton secondary">
               Voir mes projets
             </a>
-            <Link to="/showcase-clients" className="bouton secondary bouton-showcases">
-              Showcase client
+          </div>
+
+          <nav className="hero-links" aria-label="Liens complémentaires">
+            <Link to="/showcase-clients" className="btn-live">
+              Démos de sites clients
             </Link>
-            <Link to="/cv" className="bouton secondary">
+            <Link to="/cv" className="btn-live">
               Mon CV
             </Link>
-            <Link to="/autres-sites" className="bouton secondary">
+            <Link to="/autres-sites" className="btn-live">
               Autres sites
             </Link>
-          </div>
+          </nav>
         </div>
       </div>
     </section>

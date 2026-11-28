@@ -1,50 +1,29 @@
-import { useState } from "react";
-import { useParams, useNavigate, Link } from "react-router-dom";
-import {
-  projetsDev,
-  projetsCreation,
-} from "../components/data/realisations-data.tsx";
-import Error from '../components/404.tsx';
-import ImageModal from '../components/image-modal.tsx';  // Importer le composant ImageModal
+import { useCallback, useState } from "react";
+import { useParams, Link } from "react-router-dom";
+import { allProjets } from "../components/data/realisations-data.tsx";
+import Error from "../components/404.tsx";
+import ImageModal from "../components/image-modal.tsx";
 
 const RealisationsDetails = () => {
   const { projetId } = useParams();
-  const navigate = useNavigate();
 
-  const allProjets = [...projetsDev, ...projetsCreation];
-  const projet = allProjets.find((p) => p.idRea === projetId);
+  // Les hooks restent au début du composant, avant tout retour anticipé.
+  const [modalIndex, setModalIndex] = useState<number | null>(null);
+  const closeModal = useCallback(() => setModalIndex(null), []);
+
+  const currentIndex = allProjets.findIndex((p) => p.idRea === projetId);
+  const projet = allProjets[currentIndex];
 
   if (!projet) {
     return <Error />;
   }
 
-  const currentIndex = allProjets.findIndex((p) => p.idRea === projetId);
   const previousProjet = allProjets[currentIndex - 1];
   const nextProjet = allProjets[currentIndex + 1];
-  // Gestion de la galerie
-  const [isModalOpen, setIsModalOpen] = useState(false);
-  const [currentImage, setCurrentImage] = useState<string | null>(null);
-  const [currentImageIndex, setCurrentImageIndex] = useState<number>(0);
 
-  // Ouvrir la modale et afficher l'image sélectionnée
-  const openModal = (image: string, index: number) => {
-    setCurrentImage(image);
-    setCurrentImageIndex(index);
-    setIsModalOpen(true);
-  };
-
-  // Fermer la modale
-  const closeModal = () => {
-    setIsModalOpen(false);
-  };
-
-  // Naviguer entre les images de la galerie
-  const navigateImage = (index: number) => {
-    if (index >= 0 && index < projet.contentPage[0].imagesPage.images.length) {
-      setCurrentImage(projet.contentPage[0].imagesPage.images[index]);
-      setCurrentImageIndex(index);
-    }
-  };
+  // Toutes les images de la page, dans l'ordre d'affichage, pour la navigation dans la modale.
+  const allImages = projet.contentPage.flatMap((content) => content.imagesPage.images);
+  let imageOffset = 0;
 
   return (
     <section id="realisation-details">
@@ -53,14 +32,14 @@ const RealisationsDetails = () => {
           <h1>{projet.titre}</h1>
         </div>
 
-        <div className="navigation-buttons">
+        <nav className="navigation-buttons" aria-label="Navigation entre les réalisations">
           {previousProjet && (
-            <button
+            <Link
               className="bouton btn-navigation prec"
-              onClick={() => navigate(`/realisations/${previousProjet.idRea}`)}
+              to={`/realisations/${previousProjet.idRea}`}
             >
-              <span>←</span> Réalisation précédente 
-            </button>
+              <span aria-hidden="true">←</span> Réalisation précédente
+            </Link>
           )}
 
           <Link to="/realisations" className="btn-back-to-rea">
@@ -68,14 +47,14 @@ const RealisationsDetails = () => {
           </Link>
 
           {nextProjet && (
-            <button
+            <Link
               className="bouton btn-navigation suiv"
-              onClick={() => navigate(`/realisations/${nextProjet.idRea}`)}
+              to={`/realisations/${nextProjet.idRea}`}
             >
-              Réalisation suivante <span>→</span>
-            </button>
+              Réalisation suivante <span aria-hidden="true">→</span>
+            </Link>
           )}
-        </div>
+        </nav>
 
         <div className="row row-content">
           <div className="col-lg-18 col-24 col-left">
@@ -122,7 +101,7 @@ const RealisationsDetails = () => {
             <h3>Outils</h3>
             <p>
               {projet.outils.map((outil, index) => (
-                <span key={index} className="outil-span">
+                <span key={outil} className="outil-span">
                   {outil}
                   {index < projet.outils.length - 1 ? ", " : ""}
                 </span>
@@ -137,35 +116,46 @@ const RealisationsDetails = () => {
           </div>
 
           <div className="gallery">
-            {projet.contentPage.map((content, index) => (
-              <div key={index}>
-                <h3>{content.imagesPage.title}</h3>
-                <div className="image-gallery">
-                  {content.imagesPage.images.map((image, imgIdx) => (
-                    <div className="image-container" key={imgIdx}>
-                      <img
-                        src={image}
-                        alt={`Illustration de réalisation ${imgIdx + 1}`}
-                        className="gallery-image"
-                        onClick={() => openModal(image, imgIdx)} // Ouvre la modale avec l'image cliquée
-                      />
-                    </div>
-                  ))}
+            {projet.contentPage.map((content, index) => {
+              const offset = imageOffset;
+              imageOffset += content.imagesPage.images.length;
+
+              return (
+                <div key={index}>
+                  <h3>{content.imagesPage.title}</h3>
+                  <div className="image-gallery">
+                    {content.imagesPage.images.map((image, imgIdx) => (
+                      <button
+                        type="button"
+                        className="image-container button-reset"
+                        key={imgIdx}
+                        onClick={() => setModalIndex(offset + imgIdx)}
+                        aria-label={`Agrandir l'image ${offset + imgIdx + 1}`}
+                      >
+                        <img
+                          src={image}
+                          alt={`${projet.titre} — aperçu ${offset + imgIdx + 1}`}
+                          className="gallery-image"
+                          loading="lazy"
+                          decoding="async"
+                        />
+                      </button>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
 
-      {/* Afficher la modale avec l'image en grand */}
       <ImageModal
-        isOpen={isModalOpen}
+        isOpen={modalIndex !== null}
         onClose={closeModal}
-        imageUrl={currentImage || ""}
-        images={projet.contentPage[0].imagesPage.images}
-        currentIndex={currentImageIndex}
-        onNavigate={navigateImage}
+        images={allImages}
+        currentIndex={modalIndex ?? 0}
+        onNavigate={setModalIndex}
+        altPrefix={projet.titre}
       />
     </section>
   );

@@ -32,9 +32,11 @@ La première étape est d'installer et de setup le projet.
 
 ## Informations concernant le projet
 
-- Les informations affichées dans chacune des catégories du site sont toutes référencées dans des fichiers dédiés dans le dossier `src/assets/components/data`, elles sont donc à modifier directement depuis ces fichiers data.
+- Les informations affichées dans chacune des catégories du site sont toutes référencées dans des fichiers dédiés dans le dossier `src/components/data`, elles sont donc à modifier directement depuis ces fichiers data.
 
-- Il y a un script dans chacun des fichiers `404.html`et `index.html` pour permettre les redirections en cas de rafraichissement / accès au site depuis un lien direct. Ces scripts sont spécifiques pour s'adapter au fonctionnement de GitHub Pages qui gère pour le moment très mal les applications en une page.
+- Le build pré-génère le HTML de chaque page (`scripts/prerender.mjs`) : GitHub Pages sert ainsi de vraies pages (statut 200), avec un titre, une description, une URL canonique et des balises Open Graph propres à chaque URL. Le `sitemap.xml`, le `robots.txt` et la page `404.html` sont générés au même moment. Les titres et descriptions se modifient dans `src/seo.ts` ; une nouvelle réalisation ajoutée dans les données est pré-générée automatiquement.
+
+- Les images sont en WebP (1600 px de large maximum). Pour en ajouter une : `cwebp -q 80 -resize 1600 0 image.jpg -o image.webp`.
 
 - Ce site a été développé en février 2025 par moi-même, en utiisants diverses ressources accessibles publiquement (script de redirection etc...), et est surtout pour moi une introduction à React, tout en me permettant d'enfin créer un projet ayant du sens et une réelle utilité.
 

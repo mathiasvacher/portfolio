@@ -1,83 +1,83 @@
-import mouveMockup from "../../assets/img/realisations/mockup-mouve.png";
-import mouveFullscreen from "../../assets/img/realisations/mouve-clermont-min.jpg";
-import mouveMobile from "../../assets/img/realisations/mouve-clermont-mobile.jpg";
+import mouveMockup from "../../assets/img/realisations/mockup-mouve.webp";
+import mouveFullscreen from "../../assets/img/realisations/mouve-clermont-min.webp";
+import mouveMobile from "../../assets/img/realisations/mouve-clermont-mobile.webp";
 
-import planetMockup from "../../assets/img/realisations/mockup-planet.png";
-import planetFullscreen from "../../assets/img/realisations/planet-immo-min.jpg";
-import planetMobile from "../../assets/img/realisations/planet-immo-mobile.jpg";
+import planetMockup from "../../assets/img/realisations/mockup-planet.webp";
+import planetFullscreen from "../../assets/img/realisations/planet-immo-min.webp";
+import planetMobile from "../../assets/img/realisations/planet-immo-mobile.webp";
 
-import collineMockup from "../../assets/img/realisations/mockup-colline.png";
-import collineFullscreen from "../../assets/img/realisations/la-colline-bron-min.jpg";
-import collineMobile from "../../assets/img/realisations/la-colline-bron-mobile.jpg";
+import collineMockup from "../../assets/img/realisations/mockup-colline.webp";
+import collineFullscreen from "../../assets/img/realisations/la-colline-bron-min.webp";
+import collineMobile from "../../assets/img/realisations/la-colline-bron-mobile.webp";
 
-import financileiphone1 from "../../assets/img/realisations/financile-iphone-1.jpg";
-import financileiphone2 from "../../assets/img/realisations/financile-iphone-2.jpg";
-import financilemacbook1 from "../../assets/img/realisations/financile-mac-1.jpg";
-import financilemacbook2 from "../../assets/img/realisations/financile-mac-2.jpg";
+import financileiphone1 from "../../assets/img/realisations/financile-iphone-1.webp";
+import financileiphone2 from "../../assets/img/realisations/financile-iphone-2.webp";
+import financilemacbook1 from "../../assets/img/realisations/financile-mac-1.webp";
+import financilemacbook2 from "../../assets/img/realisations/financile-mac-2.webp";
 
-import filtreBgeIphone1 from "../../assets/img/realisations/filtre-bge-iphone-1.jpg";
-import filtreBgeIphone2 from "../../assets/img/realisations/filtre-bge-iphone-2.jpg";
-import filtreBgeMacbook1 from "../../assets/img/realisations/filtre-bge-mac-1.jpg";
-import filtreBgeMacbook2 from "../../assets/img/realisations/filtre-bge-mac-2.jpg";
+import filtreBgeIphone1 from "../../assets/img/realisations/filtre-bge-iphone-1.webp";
+import filtreBgeIphone2 from "../../assets/img/realisations/filtre-bge-iphone-2.webp";
+import filtreBgeMacbook1 from "../../assets/img/realisations/filtre-bge-mac-1.webp";
+import filtreBgeMacbook2 from "../../assets/img/realisations/filtre-bge-mac-2.webp";
 
-import odysseeBourgIphone1 from "../../assets/img/realisations/odyssee-bourg-iphone-1.jpg";
-import odysseeBourgIphone2 from "../../assets/img/realisations/odyssee-bourg-iphone-2.jpg";
-import odysseeBourgMacbook1 from "../../assets/img/realisations/odyssee-bourg-mac-1.jpg";
-import odysseeBourgMacbook2 from "../../assets/img/realisations/odyssee-bourg-mac-2.jpg";
+import odysseeBourgIphone1 from "../../assets/img/realisations/odyssee-bourg-iphone-1.webp";
+import odysseeBourgIphone2 from "../../assets/img/realisations/odyssee-bourg-iphone-2.webp";
+import odysseeBourgMacbook1 from "../../assets/img/realisations/odyssee-bourg-mac-1.webp";
+import odysseeBourgMacbook2 from "../../assets/img/realisations/odyssee-bourg-mac-2.webp";
 
-import agenceDuLeasingIphone1 from "../../assets/img/realisations/agence-du-leasing-iphone-1.jpg";
-import agenceDuLeasingIphone2 from "../../assets/img/realisations/agence-du-leasing-iphone-2.jpg";
-import agenceDuLeasingMacbook1 from "../../assets/img/realisations/agence-du-leasing-mac-1.jpg";
-import agenceDuLeasingMacbook2 from "../../assets/img/realisations/agence-du-leasing-mac-2.jpg";
+import agenceDuLeasingIphone1 from "../../assets/img/realisations/agence-du-leasing-iphone-1.webp";
+import agenceDuLeasingIphone2 from "../../assets/img/realisations/agence-du-leasing-iphone-2.webp";
+import agenceDuLeasingMacbook1 from "../../assets/img/realisations/agence-du-leasing-mac-1.webp";
+import agenceDuLeasingMacbook2 from "../../assets/img/realisations/agence-du-leasing-mac-2.webp";
 
-import franckArchimbaudIphone1 from "../../assets/img/realisations/franck-archimbaud-iphone-1.jpg";
-import franckArchimbaudIphone2 from "../../assets/img/realisations/franck-archimbaud-iphone-2.jpg";
-import franckArchimbaudMacbook1 from "../../assets/img/realisations/franck-archimbaud-mac-1.jpg";
-import franckArchimbaudMacbook2 from "../../assets/img/realisations/franck-archimbaud-mac-2.jpg";
+import franckArchimbaudIphone1 from "../../assets/img/realisations/franck-archimbaud-iphone-1.webp";
+import franckArchimbaudIphone2 from "../../assets/img/realisations/franck-archimbaud-iphone-2.webp";
+import franckArchimbaudMacbook1 from "../../assets/img/realisations/franck-archimbaud-mac-1.webp";
+import franckArchimbaudMacbook2 from "../../assets/img/realisations/franck-archimbaud-mac-2.webp";
 
-import plurimmoIphone1 from "../../assets/img/realisations/plurimmo-iphone-1.jpg";
-import plurimmoIphone2 from "../../assets/img/realisations/plurimmo-iphone-2.jpg";
-import plurimmoMacbook1 from "../../assets/img/realisations/plurimmo-mac-1.jpg";
-import plurimmoMacbook2 from "../../assets/img/realisations/plurimmo-mac-2.jpg";
+import plurimmoIphone1 from "../../assets/img/realisations/plurimmo-iphone-1.webp";
+import plurimmoIphone2 from "../../assets/img/realisations/plurimmo-iphone-2.webp";
+import plurimmoMacbook1 from "../../assets/img/realisations/plurimmo-mac-1.webp";
+import plurimmoMacbook2 from "../../assets/img/realisations/plurimmo-mac-2.webp";
 
-import vivreAnnecyIphone1 from "../../assets/img/realisations/vivre-annecy-iphone-1.jpg";
-import vivreAnnecyIphone2 from "../../assets/img/realisations/vivre-annecy-iphone-2.jpg";
-import vivreAnnecyMacbook1 from "../../assets/img/realisations/vivre-annecy-mac-1.jpg";
-import vivreAnnecyMacbook2 from "../../assets/img/realisations/vivre-annecy-mac-2.jpg";
+import vivreAnnecyIphone1 from "../../assets/img/realisations/vivre-annecy-iphone-1.webp";
+import vivreAnnecyIphone2 from "../../assets/img/realisations/vivre-annecy-iphone-2.webp";
+import vivreAnnecyMacbook1 from "../../assets/img/realisations/vivre-annecy-mac-1.webp";
+import vivreAnnecyMacbook2 from "../../assets/img/realisations/vivre-annecy-mac-2.webp";
 
-import vivreVillarsIphone1 from "../../assets/img/realisations/vivre-villars-iphone-1.jpg";
-import vivreVillarsIphone2 from "../../assets/img/realisations/vivre-villars-iphone-2.jpg";
-import vivreVillarsMacbook1 from "../../assets/img/realisations/vivre-villars-mac-1.jpg";
-import vivreVillarsMacbook2 from "../../assets/img/realisations/vivre-villars-mac-2.jpg";
+import vivreVillarsIphone1 from "../../assets/img/realisations/vivre-villars-iphone-1.webp";
+import vivreVillarsIphone2 from "../../assets/img/realisations/vivre-villars-iphone-2.webp";
+import vivreVillarsMacbook1 from "../../assets/img/realisations/vivre-villars-mac-1.webp";
+import vivreVillarsMacbook2 from "../../assets/img/realisations/vivre-villars-mac-2.webp";
 
-import ieLogo from "../../assets/img/realisations/ie-logo.jpg";
-import iePost from "../../assets/img/realisations/ie-post.jpg";
-import ieMoodboard from "../../assets/img/realisations/ie-moodboard.jpg";
-import ieGuide from "../../assets/img/realisations/ie-guide.jpg";
-import ieEmailing from "../../assets/img/realisations/ie-emailing.jpg";
+import ieLogo from "../../assets/img/realisations/ie-logo.webp";
+import iePost from "../../assets/img/realisations/ie-post.webp";
+import ieMoodboard from "../../assets/img/realisations/ie-moodboard.webp";
+import ieGuide from "../../assets/img/realisations/ie-guide.webp";
+import ieEmailing from "../../assets/img/realisations/ie-emailing.webp";
 
-import comeonOnboarding from "../../assets/img/realisations/comeon-onboarding.jpg";
-import comeonLogo from "../../assets/img/realisations/comeon-logo.jpg";
-import comeonHomepage from "../../assets/img/realisations/comeon-homepage.jpg";
-import comeonProfile from "../../assets/img/realisations/comeon-creation-profile.jpg";
-import comeonMap from "../../assets/img/realisations/comeon-map.jpg";
+import comeonOnboarding from "../../assets/img/realisations/comeon-onboarding.webp";
+import comeonLogo from "../../assets/img/realisations/comeon-logo.webp";
+import comeonHomepage from "../../assets/img/realisations/comeon-homepage.webp";
+import comeonProfile from "../../assets/img/realisations/comeon-creation-profile.webp";
+import comeonMap from "../../assets/img/realisations/comeon-map.webp";
 
-import cussetBatiments from "../../assets/img/realisations/cusset-batiments.jpg";
-import cussetInstructions from "../../assets/img/realisations/cusset-instructions.jpg";
-import cussetResultsTest from "../../assets/img/realisations/cusset-results-test.jpg";
+import cussetBatiments from "../../assets/img/realisations/cusset-batiments.webp";
+import cussetInstructions from "../../assets/img/realisations/cusset-instructions.webp";
+import cussetResultsTest from "../../assets/img/realisations/cusset-results-test.webp";
 
-import careR5Desktop from "../../assets/img/realisations/care-r5-desktop.jpg";
-import careR5Mobile from "../../assets/img/realisations/care-r5-mobile.jpg";
-import livingR5Desktop from "../../assets/img/realisations/livinx-r5-desktop.jpg";
-import livingR5Mobile from "../../assets/img/realisations/livinx-r5-mobile.jpg";
-import sullyDivonne from "../../assets/img/realisations/sully-divonne.jpg";
+import careR5Desktop from "../../assets/img/realisations/care-r5-desktop.webp";
+import careR5Mobile from "../../assets/img/realisations/care-r5-mobile.webp";
+import livingR5Desktop from "../../assets/img/realisations/livinx-r5-desktop.webp";
+import livingR5Mobile from "../../assets/img/realisations/livinx-r5-mobile.webp";
+import sullyDivonne from "../../assets/img/realisations/sully-divonne.webp";
 
-import jeSaisPasDesktop from "../../assets/img/autres-sites/jesaispas.jpg";
-import jeSaisPasMobile from "../../assets/img/autres-sites/jesaispas-mobile.jpg";
-import meteoDesktop from "../../assets/img/autres-sites/meteo.jpg";
-import meteoMobile from "../../assets/img/autres-sites/meteo-mobile.jpg";
-import meteoDarkDesktop from "../../assets/img/autres-sites/meteo-dark.jpg";
-import meteoDarkMobile from "../../assets/img/autres-sites/meteo-dark-mobile.jpg";
+import jeSaisPasDesktop from "../../assets/img/autres-sites/jesaispas.webp";
+import jeSaisPasMobile from "../../assets/img/autres-sites/jesaispas-mobile.webp";
+import meteoDesktop from "../../assets/img/autres-sites/meteo.webp";
+import meteoMobile from "../../assets/img/autres-sites/meteo-mobile.webp";
+import meteoDarkDesktop from "../../assets/img/autres-sites/meteo-dark.webp";
+import meteoDarkMobile from "../../assets/img/autres-sites/meteo-dark-mobile.webp";
 
 import logoAnimGif from "../../assets/img/realisations/logo-go-fresh.gif";
 
@@ -1199,3 +1199,5 @@ export const projetsCreation = [
     ],
   },
 ];
+
+export const allProjets = [...projetsDev, ...projetsCreation];

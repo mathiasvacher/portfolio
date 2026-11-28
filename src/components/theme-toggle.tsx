@@ -3,34 +3,20 @@ import { useEffect, useState } from "react";
 const storageKey = "portfolio-theme-preference";
 type Theme = "dark" | "light";
 
-const getDefaultTheme = (): Theme => {
-  const hour = new Date().getHours();
-
-  if (hour >= 22 || hour < 7) return "dark";
-
-  return window.matchMedia("(prefers-color-scheme: light)").matches
-    ? "light"
-    : "dark";
-};
+const defaultTheme: Theme = "dark";
 
 function ThemeToggle() {
-  const [theme, setTheme] = useState<Theme>(() => {
-    try {
-      const savedTheme = localStorage.getItem(storageKey);
-      if (savedTheme === "light" || savedTheme === "dark") return savedTheme;
-    } catch {
-      // Utilise les préférences de l'appareil si le stockage est indisponible.
-    }
-
-    return getDefaultTheme();
-  });
+  // Le thème enregistré est appliqué avant l'affichage par le script de index.html ;
+  // on le relit après le montage pour que le rendu pré-généré et le client concordent.
+  const [theme, setTheme] = useState<Theme>(defaultTheme);
 
   useEffect(() => {
-    document.documentElement.dataset.theme = theme;
-  }, [theme]);
+    if (document.documentElement.dataset.theme === "light") setTheme("light");
+  }, []);
 
   const toggleTheme = () => {
     const nextTheme = theme === "light" ? "dark" : "light";
+    document.documentElement.dataset.theme = nextTheme;
 
     try {
       localStorage.setItem(storageKey, nextTheme);

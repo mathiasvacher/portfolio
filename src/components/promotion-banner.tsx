@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
 type PromotionBannerProps = {
@@ -17,13 +17,16 @@ function PromotionBanner({
   actionLabel,
   actionTo,
 }: PromotionBannerProps) {
-  const [isVisible, setIsVisible] = useState(() => {
+  // Masquée au premier rendu (identique au HTML pré-généré), puis affichée si elle n'a pas été fermée.
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
     try {
-      return localStorage.getItem(storageKey) !== "dismissed";
+      setIsVisible(localStorage.getItem(storageKey) !== "dismissed");
     } catch {
-      return true;
+      setIsVisible(true);
     }
-  });
+  }, [storageKey]);
 
   const dismissBanner = () => {
     try {

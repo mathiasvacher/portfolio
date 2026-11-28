@@ -1,13 +1,14 @@
 import CvFile from '../assets/cv/CV_Mathias_Vacher.pdf';
-import CvImg from '../assets/cv/CV_Mathias_Vacher.jpg';
+import CvImg from '../assets/cv/CV_Mathias_Vacher.webp';
 
 function CV() {
   return (
     <section id="cv-page">
       <div className="gradient">
         <div className="content">
+          <h1 className="visually-hidden">CV de Mathias Vacher</h1>
 
-          <img src={CvImg} alt="CV Mathias Vacher" />
+          <img src={CvImg} alt="CV de Mathias Vacher, développeur web" width={1414} height={2000} />
 
           <div className="btn-hero">
             <a

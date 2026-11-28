@@ -37,7 +37,7 @@ const RealisationsDisplay: React.FC<RealisationsDisplayProps> = ({ titre, projet
       {projets.map((realisation) => (
         <div className='realisation-single' key={realisation.idRea}>
           <div className='realisation-img'>
-            {realisation.imgMiniature && <img src={realisation.imgMiniature} alt={realisation.titre} className='realisation-image' />}
+            {realisation.imgMiniature && <img src={realisation.imgMiniature} alt={realisation.titre} className='realisation-image' loading="lazy" decoding="async" />}
           </div>
           <div className='realisation-text'>
             <h3>{realisation.titre}</h3>

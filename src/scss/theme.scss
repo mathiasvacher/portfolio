@@ -43,8 +43,8 @@ html[data-theme='light'] {
     .services-page h3,
     .services-price,
     .services-monthly strong,
-    footer .footer-container h1,
-    #hero .gradient .content h2 {
+    footer .footer-container .site-name,
+    #hero .gradient .content h1 {
         color: var(--text-primary) !important;
     }
 

@@ -9,12 +9,12 @@ function Footer() {
       <Contact />
 
       <div className="footer-container">
-        <h1>Mathias Vacher</h1>
+        <p className="site-name">Mathias Vacher</p>
 
         <LogoSocials />
 
         <div className="bottom-footer">
-          <p>
+          <p suppressHydrationWarning>
             Copyright © {currentYear} Mathias Vacher. - Tous droits réservés.
           </p>
         </div>
