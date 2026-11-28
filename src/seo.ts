@@ -1,6 +1,6 @@
 import { allProjets } from "./components/data/realisations-data.tsx";
 
-export const SITE_URL = "https://mathiasvacher.fr";
+export const SITE_URL = "https://www.mathiasvacher.fr";
 const SITE_NAME = "Mathias Vacher";
 
 export type PageSeo = {

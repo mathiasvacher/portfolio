@@ -365,7 +365,7 @@ export default function GnomeEtRhoneShowcase() {
         <p>
           © {new Date().getFullYear()} Le Gnome et Rhône
           <br />
-          Créateur <a href="https://mathiasvacher.fr" target="_blank" rel="noreferrer">Mathias Vacher</a>
+          Créateur <a href="https://www.mathiasvacher.fr" target="_blank" rel="noreferrer">Mathias Vacher</a>
         </p>
       </footer>
       {selectedMenuImage !== null && <div className="menu-lightbox" role="dialog" aria-modal="true" aria-label="Carte agrandie" onClick={() => setSelectedMenuImage(null)}>
