@@ -2,6 +2,7 @@ import { allProjets } from "./components/data/realisations-data.tsx";
 
 export const SITE_URL = "https://www.mathiasvacher.fr";
 const SITE_NAME = "Mathias Vacher";
+const DEFAULT_OG_IMAGE = "/og-image.jpg";
 
 export type PageSeo = {
   title: string;
@@ -162,9 +163,19 @@ export function renderHeadTags(seo: PageSeo): string {
     `<meta property="og:title" content="${esc(seo.title)}">`,
     `<meta property="og:description" content="${esc(seo.description)}">`,
     `<meta property="og:url" content="${url}">`,
-    `<meta name="twitter:card" content="${seo.image ? "summary_large_image" : "summary"}">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
   ];
-  if (seo.image) tags.push(`<meta property="og:image" content="${absoluteUrl(seo.image)}">`);
+  if (seo.image) {
+    tags.push(`<meta property="og:image" content="${absoluteUrl(seo.image)}">`);
+  } else {
+    // Capture du hero (public/og-image.jpg), utilisée par défaut pour les partages.
+    tags.push(
+      `<meta property="og:image" content="${SITE_URL}${DEFAULT_OG_IMAGE}">`,
+      `<meta property="og:image:width" content="1200">`,
+      `<meta property="og:image:height" content="630">`,
+      `<meta property="og:image:alt" content="Mathias Vacher — Développeur web freelance">`,
+    );
+  }
   for (const data of seo.jsonLd ?? []) {
     tags.push(`<script type="application/ld+json">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>`);
   }
