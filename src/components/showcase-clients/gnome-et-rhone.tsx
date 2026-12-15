@@ -112,7 +112,7 @@ export default function GnomeEtRhoneShowcase() {
 
   const showcase = (
     <div className="gnome-showcase">
-      <Link className="showcase-back" to="/showcase-clients">
+      <Link className="showcase-back" to="/showcase-clients/">
         ← Retour
       </Link>
       <header className="site-header">

@@ -86,7 +86,7 @@ function App() {
         storageKey="portfolio-services-banner-dismissed"
         message="Faites décoller votre présence en ligne avec un site sur mesure, pensé pour transformer vos visiteurs en clients."
         actionLabel="Découvrir les formules"
-        actionTo="/services"
+        actionTo="/services/"
       />
     </MotionConfig>
   );

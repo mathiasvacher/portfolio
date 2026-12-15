@@ -11,7 +11,7 @@ function ServicesPromo() {
             Je crée des sites vitrines clés en main, pensés pour améliorer votre image, être trouvé sur Google et attirer de nouveaux clients.
           </p>
         </div>
-        <Link className="bouton" to="/services">Découvrir mes services</Link>
+        <Link className="bouton" to="/services/">Découvrir mes services</Link>
       </div>
     </section>
   );

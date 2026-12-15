@@ -19,7 +19,7 @@ function Hero() {
           <LogoSocials />
 
           <div className="btn-hero">
-            <Link to="/services" className="bouton">
+            <Link to="/services/" className="bouton">
               Découvrir mes services
             </Link>
             <a href="#realisations" className="bouton secondary">
@@ -28,13 +28,13 @@ function Hero() {
           </div>
 
           <nav className="hero-links" aria-label="Liens complémentaires">
-            <Link to="/showcase-clients" className="btn-live">
+            <Link to="/showcase-clients/" className="btn-live">
               Démos de sites clients
             </Link>
-            <Link to="/cv" className="btn-live">
+            <Link to="/cv/" className="btn-live">
               Mon CV
             </Link>
-            <Link to="/autres-sites" className="btn-live">
+            <Link to="/autres-sites/" className="btn-live">
               Autres sites
             </Link>
           </nav>

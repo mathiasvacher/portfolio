@@ -36,20 +36,20 @@ const RealisationsDetails = () => {
           {previousProjet && (
             <Link
               className="bouton btn-navigation prec"
-              to={`/realisations/${previousProjet.idRea}`}
+              to={`/realisations/${previousProjet.idRea}/`}
             >
               <span aria-hidden="true">←</span> Réalisation précédente
             </Link>
           )}
 
-          <Link to="/realisations" className="btn-back-to-rea">
+          <Link to="/realisations/" className="btn-back-to-rea">
             Retour aux réalisations
           </Link>
 
           {nextProjet && (
             <Link
               className="bouton btn-navigation suiv"
-              to={`/realisations/${nextProjet.idRea}`}
+              to={`/realisations/${nextProjet.idRea}/`}
             >
               Réalisation suivante <span aria-hidden="true">→</span>
             </Link>

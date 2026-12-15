@@ -72,7 +72,7 @@ function Services() {
             Je crée des sites vitrines clés en main pour les établissements qui souhaitent se démarquer. Votre futur client doit comprendre en quelques secondes qui vous êtes, ce que vous proposez et pourquoi il doit vous choisir plutôt qu’un autre.
           </p>
           <div className="services-hero__actions">
-            <Link className="bouton" to="/services#contact">Parlons de votre projet</Link>
+            <Link className="bouton" to="/services/#contact">Parlons de votre projet</Link>
           </div>
         </div>
       </section>
@@ -152,14 +152,14 @@ function Services() {
             Chaque projet est pensé pour répondre à un besoin précis, avec une attention particulière portée à l’identité, à la clarté et à l’expérience utilisateur.
           </p>
         </div>
-        <Link className="bouton secondary" to="/realisations">Voir mes réalisations</Link>
+        <Link className="bouton secondary" to="/realisations/">Voir mes réalisations</Link>
       </section>
 
       <section className="services-cta">
         <p className="services-eyebrow">Prêt à passer à l’étape suivante ?</p>
         <h2>Votre établissement mérite une vitrine à sa hauteur.</h2>
         <p>Parlons de votre activité et imaginons un site qui améliore votre image, vous aide à être trouvé et donne envie à vos futurs clients de pousser votre porte.</p>
-        <Link className="bouton" to="/services#contact">En discuter</Link>
+        <Link className="bouton" to="/services/#contact">En discuter</Link>
       </section>
     </div>
   );

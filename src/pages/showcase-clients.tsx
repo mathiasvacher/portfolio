@@ -61,7 +61,7 @@ function ShowcaseClients() {
                   <p>Projet : <span>{site.location}</span><span>{site.type}</span></p>
                 </div>
                 <div className="realisation-buttons">
-                  <Link to={`/showcase-clients/${site.slug}`} className="bouton btn-projet" aria-label={`Découvrir le site ${site.name}`}>
+                  <Link to={`/showcase-clients/${site.slug}/`} className="bouton btn-projet" aria-label={`Découvrir le site ${site.name}`}>
                     Découvrir le site
                   </Link>
                 </div>

@@ -36,7 +36,7 @@ function HeaderNav({ type = "desktop", id, className = "", hidden = false, onNav
       aria-label="Navigation principale"
       inert={hidden}
     >
-      <Link className="header-nav__link" to="/services" onClick={onNavigate}>
+      <Link className="header-nav__link" to="/services/" onClick={onNavigate}>
         Services
       </Link>
       <Link

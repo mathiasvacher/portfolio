@@ -92,7 +92,7 @@ export const projetsDev = [
       "Une application qui aide à choisir quoi manger et à trouver où aller, sans prise de tête.",
     outils: ["React", "TypeScript", "Vite", "CSS", "Google Maps"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/je-sais-pas",
+    lienBoutonProjet: "/realisations/je-sais-pas/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.jesaispas.mathiasvacher.fr/",
 
@@ -156,7 +156,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/planet-immo",
+    lienBoutonProjet: "/realisations/planet-immo/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.planet-immo.fr/",
 
@@ -220,7 +220,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/la-colline-bron",
+    lienBoutonProjet: "/realisations/la-colline-bron/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.la-colline-bron.fr/",
 
@@ -284,7 +284,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/care-livinx-concours-r5",
+    lienBoutonProjet: "/realisations/care-livinx-concours-r5/",
     texteBoutonLive: "En apprendre + sur le concours",
     lienBoutonLive: "https://www.echantillonsclub.com/217009-renault-5-electrique-gagner-jeu-concours-gratuit.html",
 
@@ -349,7 +349,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/mouve-clermont",
+    lienBoutonProjet: "/realisations/mouve-clermont/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.mouve-clermont.com/",
 
@@ -414,7 +414,7 @@ export const projetsDev = [
       "Éditeur Gutenberg",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/financile",
+    lienBoutonProjet: "/realisations/financile/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://financile.adjectif.com/",
 
@@ -480,7 +480,7 @@ export const projetsDev = [
       "Dev. de fonctions sur-mesures",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/agence-du-leasing",
+    lienBoutonProjet: "/realisations/agence-du-leasing/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.agenceduleasing.com/",
 
@@ -540,7 +540,7 @@ export const projetsDev = [
       "Un site immobilier bilingue, pensé pour présenter avec clarté la résidence Le Clos Bel Ami.",
     outils: ["WordPress", "PHP", "ACF", "API", "JavaScript", "Sass", "Google Maps"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/sully-divonne-les-bains",
+    lienBoutonProjet: "/realisations/sully-divonne-les-bains/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.sully-divonne.com/?lang=fr",
 
@@ -591,7 +591,7 @@ export const projetsDev = [
       "Une application simple pour consulter la météo d’une ville et ses prévisions.",
     outils: ["React", "TypeScript", "Vite", "API Open-Meteo", "Sass"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/meteo",
+    lienBoutonProjet: "/realisations/meteo/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.meteo.mathiasvacher.fr/",
 
@@ -636,7 +636,7 @@ export const projetsDev = [
       "J'ai participé au dev. de la refonte des pages programmes du site Plurimmo.",
     outils: ["PHP", "API", "WordPress", "HTML", "Sass", "ACF"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/plurimmo",
+    lienBoutonProjet: "/realisations/plurimmo/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.plurimmo.fr/",
 
@@ -703,7 +703,7 @@ export const projetsDev = [
       "Tenue de réunions",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/filtre-bge",
+    lienBoutonProjet: "/realisations/filtre-bge/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.filtre-bge.fr/",
 
@@ -772,7 +772,7 @@ export const projetsDev = [
       "Conception de A à Z",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/franck-archimbaud",
+    lienBoutonProjet: "/realisations/franck-archimbaud/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://franckarchimbaud.fr/",
 
@@ -842,7 +842,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/vivre-villars",
+    lienBoutonProjet: "/realisations/vivre-villars/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.vivre-villars.fr/",
 
@@ -908,7 +908,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/vivre-annecy",
+    lienBoutonProjet: "/realisations/vivre-annecy/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.vivre-annecy.fr/",
 
@@ -974,7 +974,7 @@ export const projetsDev = [
       "NPM",
     ],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/odyssee-bourg",
+    lienBoutonProjet: "/realisations/odyssee-bourg/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://www.odyssee-bourg.fr/",
 
@@ -1033,7 +1033,7 @@ export const projetsCreation = [
       "J'ai pu créer, imaginer et donner une identité à une marque fictive de livraison de repas gastronomique.",
     outils: ["Figma", "Illustrator", "Figma Slides", "Photoshop", "InDesign"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/invite-etoile",
+    lienBoutonProjet: "/realisations/invite-etoile/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive:
       "https://www.figma.com/deck/thFG2apzHX8q8WRHxsM2Cy/Dossier-invit%C3%A9-%C3%A9toil%C3%A9?node-id=1-25&t=xTJGnx4AmS2K8Ef0-1",
@@ -1077,7 +1077,7 @@ export const projetsCreation = [
       "Création et maquettage d'une application de mise en relation de salle de concert & d'artistes.",
     outils: ["Figma", "Photoshop", "Illustrator"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/come-on",
+    lienBoutonProjet: "/realisations/come-on/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive:
       "https://www.figma.com/proto/2OftsdFPf8sxbVeFXgiWrQ/Application-UX-Musicien-%2F-Salle---Mathias-VACHER?node-id=4402-28&t=T7c71fKeOhIMxy7u-1",
@@ -1121,7 +1121,7 @@ export const projetsCreation = [
       "Création et maquettage d'une application de visite de lieux historiques de la région Lyonnaise.",
     outils: ["Figma", "Photoshop", "Illustrator"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/cusset-histoire",
+    lienBoutonProjet: "/realisations/cusset-histoire/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive:
       "https://www.figma.com/proto/BU0UrpVoj4XkhMTQVruvSu/Application-Histoire-de-l'art?node-id=0-1&t=NoDaCaF43XRX53xV-1",
@@ -1165,7 +1165,7 @@ export const projetsCreation = [
       "Création d'un motion design très simple d'un logo d'une marque fictive - Go Fresh",
     outils: ["After Effect", "Illustrator"],
     texteBoutonProjet: "Voir le projet",
-    lienBoutonProjet: "/realisations/motion-design-logo-gofresh",
+    lienBoutonProjet: "/realisations/motion-design-logo-gofresh/",
     texteBoutonLive: "Voir en direct",
     lienBoutonLive: "https://youtu.be/StG4Q6yNf3E",
 
