@@ -26,8 +26,8 @@ La première étape est d'installer et de setup le projet.
 1. Add les changements : `git add .`
 2. Commit les changements : `git commit -m "Informations concernants les changements"`
 3. Push les changements : `git push`
-4. Construire le projet pour préparer le déploiement : `npm run build`
-5. Déployer le projet sur GitHub Pages : `npm run deploy`
+
+Le push sur `main` suffit : GitHub Actions construit le site et le publie automatiquement (`.github/workflows/deploy.yml`). `npm run deploy` reste possible en secours, après un `git pull`.
 
 
 ## Informations concernant le projet
