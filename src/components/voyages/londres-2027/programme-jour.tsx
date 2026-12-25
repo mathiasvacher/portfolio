@@ -25,7 +25,7 @@ function ProgrammeJour({ jour, prevision, minutes }: Props) {
     <>
       <div className="encart-meteo">
         <h3>Météo</h3>
-        <MeteoJour jour={jour} prevision={prevision} />
+        <MeteoJour jour={jour} prevision={prevision} minutes={minutes} />
       </div>
 
       <ul className="etapes">

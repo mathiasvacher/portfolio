@@ -152,11 +152,15 @@ function VoyageLondres2027() {
                 : "Les prévisions s'afficheront ici automatiquement à partir du 30 janvier environ. En février à Londres, il fait d'habitude 8 à 9 °C le jour et 2 à 3 °C la nuit, avec de la pluie environ un jour sur trois."}
             </p>
             <ul className="etapes">
-              {jours.map((jour) => (
+              {jours.map((jour, index) => (
                 <li key={jour.id}>
                   <time>{`${jour.abrege} ${jour.numero}`}</time>
                   <div>
-                    <MeteoJour jour={jour} prevision={previsions[jour.date]} />
+                    <MeteoJour
+                      jour={jour}
+                      prevision={previsions[jour.date]}
+                      minutes={maintenant?.jour === index ? maintenant.minutes : undefined}
+                    />
                   </div>
                 </li>
               ))}
