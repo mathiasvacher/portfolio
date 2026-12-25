@@ -113,8 +113,8 @@ const staticPages: Record<string, PageSeo> = {
   },
   // Voyages : pages personnelles, non indexées et absentes du sitemap.
   "/voyages/londres-2027": {
-    title: "Bon voyage Océane et Mathias",
-    description: "Londres, du 14 au 17 février 2027.",
+    title: "Londres en amoureux",
+    description: "Notre carnet de voyage, du 14 au 17 février 2027.",
     path: "/voyages/londres-2027/",
     icon: "/voyages/londres-2027/favicon.svg",
     noindex: true,
