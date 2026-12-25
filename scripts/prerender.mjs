@@ -18,7 +18,6 @@ const template = await readFile(join(distDir, "index.html"), "utf8");
 const buildPage = async (url, seo) => {
   const appHtml = await render(url);
   return template
-    .replace('href="/favicon.svg"', `href="${seo.icon ?? "/favicon.svg"}"`)
     .replace("<!--app-head-->", renderHeadTags(seo))
     .replace("<!--app-html-->", appHtml);
 };
@@ -39,7 +38,6 @@ const today = new Date().toISOString().slice(0, 10);
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${prerenderRoutes
-  .filter((route) => !getSeo(route).noindex)
   .map((route) => `  <url><loc>${SITE_URL}${getSeo(route).path}</loc><lastmod>${today}</lastmod></url>`)
   .join("\n")}
 </urlset>

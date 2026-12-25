@@ -13,8 +13,6 @@ export type PageSeo = {
   type?: "website" | "article" | "profile";
   jsonLd?: Record<string, unknown>[];
   noindex?: boolean;
-  /** Favicon propre à la page (celui du portfolio par défaut). */
-  icon?: string;
 };
 
 const person = {
@@ -110,14 +108,6 @@ const staticPages: Record<string, PageSeo> = {
     description:
       "Une sélection de sites utilitaires imaginés et développés par Mathias Vacher : « Je sais pas » pour choisir quoi manger, une application météo, et d'autres.",
     path: "/autres-sites/",
-  },
-  // Voyages : pages personnelles, non indexées et absentes du sitemap.
-  "/voyages/londres-2027": {
-    title: "Londres en amoureux",
-    description: "Notre carnet de voyage, du 14 au 17 février 2027.",
-    path: "/voyages/londres-2027/",
-    icon: "/voyages/londres-2027/favicon.svg",
-    noindex: true,
   },
 };
 

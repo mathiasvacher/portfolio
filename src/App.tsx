@@ -19,7 +19,6 @@ const AutresSites = lazy(() => import("./pages/autres-sites.tsx"));
 const Services = lazy(() => import("./pages/services.tsx"));
 const ShowcaseClients = lazy(() => import("./pages/showcase-clients.tsx"));
 const GnomeEtRhoneShowcase = lazy(() => import("./components/showcase-clients/gnome-et-rhone.tsx"));
-const VoyageLondres2027 = lazy(() => import("./pages/voyages/londres-2027.tsx"));
 
 const pageVariants = {
   initial: { opacity: 0 },
@@ -44,13 +43,6 @@ const routes: { path: string; element: ReactNode }[] = [
   { path: "*", element: <Error /> },
 ];
 
-// Pages affichées sans l'interface du portfolio (header, footer, bannière) pour conserver leur identité propre :
-// sites clients et carnets de voyage.
-const standalonePages: Record<string, ReactNode> = {
-  "/showcase-clients/gnome-et-rhone": <GnomeEtRhoneShowcase />,
-  "/voyages/londres-2027": <VoyageLondres2027 />,
-};
-
 function AnimatedRoutes() {
   const location = useLocation();
   return (
@@ -68,11 +60,14 @@ function App() {
   const location = useLocation();
   const pathname = location.pathname.replace(/\/+$/, "") || "/";
 
-  if (standalonePages[pathname]) {
+  // Les sites clients sont affichés sans l'interface du portfolio pour conserver leur identité propre.
+  if (pathname === "/showcase-clients/gnome-et-rhone") {
     return (
       <>
         <SeoHead />
-        <Suspense fallback={null}>{standalonePages[pathname]}</Suspense>
+        <Suspense fallback={null}>
+          <GnomeEtRhoneShowcase />
+        </Suspense>
       </>
     );
   }
